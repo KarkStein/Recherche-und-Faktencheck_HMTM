@@ -6,7 +6,7 @@ Hier liegt, was ihr nach dem Seminar weiter nutzen könnt: die Folien als PDF, s
 
 Diese Seite liegt auf GitHub, einer Plattform für Textdateien mit Änderungsverlauf. Ihr braucht dafür kein Konto: Lesen, Kopieren und Herunterladen geht ohne. Wer mit GitHub nichts anfangen will, nimmt das [Gesamtpaket](gesamtpaket/README.md): alles in einer ZIP-Datei, lesbar im Browser, auch ohne Internet.
 
-Stand: 16.11.2026 · Lizenz: [CC BY 4.0](LICENSE)
+Stand: 21.11.2026 · Lizenz: [CC BY 4.0](LICENSE)
 
 ## Was wo liegt
 
@@ -16,7 +16,7 @@ Stand: 16.11.2026 · Lizenz: [CC BY 4.0](LICENSE)
 | [ki/](ki/README.md) | KI in der Recherche: [Tools und Spickzettel](ki/tools/README.md), [Prompts](ki/prompts/README.md), sechs [Skills](ki/skills/README.md) zum Kopieren oder Hochladen und der Faktencheck-Assistent [Moby](ki/agent/moby/README.md) | 4–6 |
 | [faktencheck/](faktencheck/README.md) | [Texte prüfen: das Handwerk](faktencheck/text-pruefen.md); [Bilder prüfen und Geolokation](faktencheck/bilder-pruefen.md) | 5 |
 | [links/](links/README.md) | [Werkzeuge nach Kapiteln](links/werkzeuge.md), [Lesetipps: Artikel, Podcasts, Studien, Bücher](links/lesetipps.md), [Recherche-Links zu Kulturthemen](links/kultur.md) | alle |
-| [folien/](folien/README.md) | die [Seminarfolien als PDF](folien/Folien_Recherche_und_Faktencheck.pdf), korrigierte Fassung, ohne Sprechernotizen; hier im Repo ohne Fotos Dritter | alle |
+| [folien/](folien/README.md) | die [Seminarfolien als PDF](folien/Folien_Recherche_und_Faktencheck.pdf), korrigierte Fassung, ohne Sprechernotizen; hier im Repo ohne Fotos Dritter; dazu die [Lösungen zum Leitfall Kammerspiele](folien/loesungen.md) | alle |
 | [gesamtpaket/](gesamtpaket/README.md) | alles in einer ZIP-Datei zum Herunterladen und Weitergeben | – |
 
 Die Kapitel sind die der [Seminarfolien](folien/README.md). Jeder Ordner hat eine eigene Seite, die erklärt, was darin liegt.

@@ -42,7 +42,7 @@ ZEITSTEMPEL = (2026, 1, 1, 0, 0, 0)
 # Seiten der Leseversion in dieser Reihenfolge: Gruppe, dann (Datei, Titel im Inhaltsverzeichnis)
 GRUPPEN = [
     ("Start", [("README.md", "Start")]),
-    ("Folien", [("folien/README.md", "Seminarfolien")]),
+    ("Folien", [("folien/README.md", "Seminarfolien"), ("folien/loesungen.md", "Lösungen zum Leitfall")]),
     ("Suchen", [
         ("suche/dokumentieren.md", "Dokumentieren"),
         ("suche/google-operatoren.md", "Suchen im Web"),
